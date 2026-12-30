@@ -4,3 +4,6 @@
 
 /* Inline gift details */
 .gift-detail{position:relative;max-width:430px;margin:22px auto 0;padding:28px 20px 24px;border:1px solid #d8c5a8;background:linear-gradient(145deg,#fffaf2,#f1e6d6);text-align:center;animation:modalIn .2s ease-out}.gift-detail-close{position:absolute;top:10px;right:12px;border:0;background:transparent;color:#8c704a;font:11px Montserrat;cursor:pointer;padding:7px}.gift-detail-icon{width:62px;height:62px;margin:0 auto 12px;border:1px solid #c9ad82;border-radius:50%;display:grid;place-items:center;color:#a17d4e}.gift-detail h3{font:500 24px 'Playfair Display';color:#72583c;margin:10px 0 18px}.gift-detail .qr-placeholder{width:210px;height:210px;margin:0 auto}.gift-detail .physical-address{margin-top:14px}.gift-detail .eyebrow{margin:8px 0}
+
+/* Cover invitation envelope button */
+.cover-link{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-width:190px;padding:13px 24px}.cover-envelope{display:grid;place-items:center;color:#f8ead4}.cover-link span:last-child{font:500 11px Montserrat;letter-spacing:1.5px}
