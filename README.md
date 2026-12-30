@@ -15,6 +15,6 @@ Website undangan digital berbasis React + Vite.
 
 ## Catatan sebelum publikasi
 - Musik Beautiful in White belum disertakan. Tambahkan hanya file audio yang pengguna berhak gunakan, lalu implementasikan pemutaran setelah tombol Buka Undangan.
-- Data rekening dan alamat kirim hadiah belum diberikan.
+- QR Code DANA dan nama penerima belum diberikan. Alamat kirim hadiah sudah tercantum: Lajana, Kel. Limpomajang.
 - Form ucapan saat ini hanya menyimpan sementara di browser. Untuk penyimpanan bersama, hubungkan database (misalnya Supabase) dan siapkan kebijakan keamanan.
 - Ilustrasi mempelai saat ini berupa ornamen CSS, bukan foto asli atau aset yang disalin dari situs referensi.
