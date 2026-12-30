@@ -154,7 +154,7 @@ function App() {
             {giftView === 'dana' ? (
               <>
                 <div className="modal-icon"><Mail size={30} /></div>
-                <p className="eyebrow">AMPL0P DIGITAL</p>
+                <p className="eyebrow">AMPLOP DIGITAL</p>
                 <h2 id="gift-modal-title">QR Code DANA</h2>
                 <div className="qr-placeholder"><span>QR DANA</span><small>Gambar QR Code akan ditampilkan di sini</small></div>
                 <p className="modal-note">Nama penerima akan dicantumkan bersama QR Code.</p>
