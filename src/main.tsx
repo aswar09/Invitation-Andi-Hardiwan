@@ -48,7 +48,7 @@ function App() {
         <div className="cover-flower">✿　❀　✿</div>
         <p className="date">RABU, 13 JANUARI 2027</p>
         <p className="to">Kepada Yth. Bapak/Ibu/Saudara/i</p>
-        <a className="primary cover-link" href="#undangan">Lihat Undangan</a>
+        <a className="primary cover-link" href="#undangan"><span className="cover-envelope"><Mail size={25} strokeWidth={1.4} /></span><span>Buka Undangan</span></a>
       </div>
 
       <main id="undangan">
