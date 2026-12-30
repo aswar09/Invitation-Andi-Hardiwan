@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Gift, Mail, X, MapPin, Heart } from 'lucide-react';
+import { Gift, Mail, MapPin } from 'lucide-react';
 import './style.css';
 
 const wedding = new Date('2027-01-13T10:00:00+08:00');
@@ -148,25 +148,23 @@ function App() {
       <footer>Undangan Pernikahan • 13 Januari 2027</footer>
 
       {giftView && (
-        <div className="gift-modal-backdrop" role="presentation" onClick={() => setGiftView(null)}>
-          <div className="gift-modal" role="dialog" aria-modal="true" aria-labelledby="gift-modal-title" onClick={e => e.stopPropagation()}>
-            <button className="modal-close" type="button" aria-label="Tutup" onClick={() => setGiftView(null)}><X size={20} /></button>
-            {giftView === 'dana' ? (
-              <>
-                <div className="modal-icon"><Mail size={30} /></div>
-                <p className="eyebrow">AMPLOP DIGITAL</p>
-                <h2 id="gift-modal-title">QR Code DANA</h2>
-                <div className="qr-placeholder"><span>QR DANA</span><small>Gambar QR Code akan ditampilkan di sini</small></div>
-                <p className="modal-note">Nama penerima akan dicantumkan bersama QR Code.</p>
-              </>
-            ) : (
-              <>
-                <div className="modal-icon gift-modal-icon"><Gift size={42} /></div>
-                <h2 id="gift-modal-title">Kirim Hadiah</h2>
-                <div className="physical-address"><MapPin size={19} /><span>Lajana, Kel. Limpomajang</span></div>
-              </>
-            )}
-          </div>
+        <div className="gift-detail" aria-live="polite">
+          <button className="gift-detail-close" type="button" onClick={() => setGiftView(null)}>Tutup</button>
+          {giftView === 'dana' ? (
+            <>
+              <div className="gift-detail-icon"><Mail size={28} /></div>
+              <p className="eyebrow">AMPLOP DIGITAL</p>
+              <h3>QR Code DANA</h3>
+              <div className="qr-placeholder"><span>QR DANA</span><small>Gambar QR Code akan ditampilkan di sini</small></div>
+              <p className="modal-note">Nama penerima akan dicantumkan bersama QR Code.</p>
+            </>
+          ) : (
+            <>
+              <div className="gift-detail-icon"><Gift size={38} /></div>
+              <h3>Kirim Hadiah</h3>
+              <div className="physical-address"><MapPin size={19} /><span>Lajana, Kel. Limpomajang</span></div>
+            </>
+          )}
         </div>
       )}
     </>
