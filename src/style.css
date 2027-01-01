@@ -7,3 +7,33 @@
 
 /* Cover invitation envelope button */
 .cover-link{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-width:190px;padding:13px 24px}.cover-envelope{display:grid;place-items:center;color:#f8ead4}.cover-link span:last-child{font:500 11px Montserrat;letter-spacing:1.5px}
+
+
+/* Reference-inspired split cover and live bird animation */
+.cover{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(330px,.72fr);gap:0;padding:0;background:#dce6df;align-items:stretch}
+.cover-left{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px;position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#24372fdd,#5f765dcc),radial-gradient(ellipse at 35% 45%,#d9c5a0,#304a3e 70%);isolation:isolate}
+.cover-left:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 20% 15%,#f1e4c455,transparent 35%),radial-gradient(ellipse at 80% 85%,#d3b98c55,transparent 35%)}
+.cover-left .eyebrow,.cover-left .date{color:#fff}
+.cover-left h1{color:#fff;text-shadow:0 2px 16px #15251c88}
+.cover-left h1 span{color:#ead5a8}
+.cover-left-ornament{font-size:54px;color:#e3d2a6;margin-bottom:14px}
+.invitation-card{min-height:100svh;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 28px 110px;background:linear-gradient(145deg,#fffdf5 0%,#f3f0e2 52%,#e8eee2 100%);border-left:5px solid #c9b58a;box-shadow:inset 0 0 45px #a5b49b33}
+.invitation-card:before,.invitation-card:after{content:"";position:absolute;left:0;right:0;height:110px;pointer-events:none;opacity:.65;background:radial-gradient(ellipse at 10% 0%,#86b9a2 0 2px,transparent 3px),radial-gradient(ellipse at 24% 8%,#a8cdb8 0 3px,transparent 4px),radial-gradient(ellipse at 75% 5%,#8ebaa4 0 3px,transparent 4px),radial-gradient(ellipse at 90% 0%,#9fc6b2 0 2px,transparent 3px)}
+.invitation-card:before{top:0;border-bottom:1px solid #d7d9c8}
+.invitation-card:after{bottom:0}
+.leaf-ornament{position:absolute;top:28px;left:0;right:0;color:#80ad99;font-size:36px;letter-spacing:12px}
+.script-title{font:italic 26px 'Great Vibes',cursive;color:#607e70;margin:0 0 10px}
+.invitation-card h2{font:500 clamp(18px,2vw,25px) 'Playfair Display',serif;letter-spacing:1px;color:#4e554b;margin:0}
+.card-date{font:16px 'Playfair Display',serif;letter-spacing:3px;color:#5f665d;margin:12px 0 30px}
+.invitation-card .to{font:14px/1.8 Montserrat,sans-serif;color:#5d655b;margin:12px 0 8px}
+.invitation-card .cover-link{background:linear-gradient(90deg,#78a98c,#426c58);border-radius:28px;min-width:190px;padding:12px 22px;letter-spacing:0;z-index:3}
+.invitation-card .cover-envelope{color:#fff}
+.peacock-ornament{position:absolute;bottom:22px;left:0;right:0;font-size:48px;filter:saturate(.8);opacity:.9}
+.bird-flock{position:absolute;inset:12% 4% 14%;pointer-events:none;overflow:hidden;z-index:2}
+.flying-bird{position:absolute;left:-8%;top:var(--top);font:700 21px/1 Arial,sans-serif;color:#5d7468;text-shadow:0 1px 2px #fff;opacity:0;animation:birdFlight var(--duration) linear var(--delay) infinite}
+.bird-1{--top:12%;--duration:13s;--delay:0s}.bird-2{--top:27%;--duration:16s;--delay:1.4s}.bird-3{--top:43%;--duration:14s;--delay:3s}.bird-4{--top:58%;--duration:17s;--delay:4.6s}.bird-5{--top:70%;--duration:15s;--delay:6s}.bird-6{--top:34%;--duration:18s;--delay:7.5s}.bird-7{--top:82%;--duration:16s;--delay:9s}
+@keyframes birdFlight{0%{transform:translate(-10vw,18px) scale(.72) rotate(-12deg);opacity:0}8%{opacity:.8}50%{transform:translate(48vw,-24px) scale(.9) rotate(12deg);opacity:.85}92%{opacity:.8}100%{transform:translate(105vw,12px) scale(.7) rotate(-8deg);opacity:0}}
+.portrait{overflow:hidden;border-radius:110px 110px 90px 90px}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.cover{grid-template-columns:1fr}.cover-left{min-height:46svh;padding:42px 20px}.cover-left h1{font-size:clamp(30px,8vw,46px)}.invitation-card{min-height:76svh;border-left:0;border-top:4px solid #c9b58a;padding:88px 22px 100px}.bird-flock{inset:10% 2% 12%}.peacock-ornament{font-size:38px}.portrait{width:190px;height:220px}}
+@media(prefers-reduced-motion:reduce){.flying-bird{animation:none;opacity:.65;left:10%}.bird-2{left:22%}.bird-3{left:35%}.bird-4{left:48%}.bird-5{left:61%}.bird-6{left:74%}.bird-7{left:85%}}
