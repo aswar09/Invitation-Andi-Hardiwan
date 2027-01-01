@@ -51,7 +51,7 @@ function App() {
         </div>
         <div className="invitation-card">
           <div className="leaf-ornament">❧　❦　❧</div>
-          <div className="bird-flock" aria-hidden="true">{Array.from({length:7},(_,i)=><span key={i} className={`flying-bird bird-${i+1}`}>⌁</span>)}</div>
+          <div className="bird-flock" aria-hidden="true">{Array.from({length:7},(_,i)=><span key={i} className={`flying-bird bird-${i+1}`}><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 17 Q10 4 20 16 Q30 4 38 17" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" /></svg></span>)}</div>
           <p className="script-title">The Wedding Of</p>
           <h2>BESSE ANA &amp; ANDI IWAN</h2>
           <p className="card-date">13.01.2027</p>
