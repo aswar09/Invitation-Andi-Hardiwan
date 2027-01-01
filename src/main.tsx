@@ -15,6 +15,20 @@ function App() {
   const [attendance, setAttendance] = useState('Hadir');
   const [wishes, setWishes] = useState<Wish[]>([]);
   const [giftView, setGiftView] = useState<GiftView>(null);
+  const [isOpened, setIsOpened] = useState(false);
+
+  useEffect(() => {
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = isOpened ? previousOverflow : 'hidden';
+    return () => { document.body.style.overflow = previousOverflow; };
+  }, [isOpened]);
+
+  const openInvitation = () => {
+    setIsOpened(true);
+    window.setTimeout(() => {
+      document.getElementById('undangan')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 50);
+  };
 
   useEffect(() => {
     const tick = () => {
@@ -56,12 +70,12 @@ function App() {
           <h2>BESSE ANA &amp; ANDI IWAN</h2>
           <p className="card-date">13.01.2027</p>
           <p className="to">Kepada Yth.<br />Tamu Undangan</p>
-          <a className="primary cover-link" href="#undangan"><span className="cover-envelope"><Mail size={19} strokeWidth={1.5} /></span><span>Buka Undangan</span></a>
+          <button className="primary cover-link" type="button" onClick={openInvitation}><span className="cover-envelope"><Mail size={19} strokeWidth={1.5} /></span><span>Buka Undangan</span></button>
           <div className="peacock-ornament" aria-hidden="true">🦚　　🦚</div>
         </div>
       </div>
 
-      <main id="undangan">
+      {isOpened && <main id="undangan">
         <section className="intro">
           <p className="arabic">وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةً</p>
           <p>“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya...”</p>
@@ -154,8 +168,8 @@ function App() {
           <p>Baso Pawiloi / Besse Wari<br />Aswar S.E / Besse Hardianti S.Pd<br />Andi Ramli / Besse Herawati S.Kep Ners</p>
           <h2>Andi Hardiwan & Besse Kasmia Wardana</h2>
         </section>
-      </main>
-      <footer>Undangan Pernikahan • 13 Januari 2027</footer>
+      </main>}
+      {isOpened && <footer>Undangan Pernikahan • 13 Januari 2027</footer>}
 
       {giftView && (
         <div className="gift-detail" aria-live="polite">
