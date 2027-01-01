@@ -42,13 +42,23 @@ function App() {
   return (
     <>
       <div className="cover">
-        <div className="cover-ornament">❀</div>
-        <p className="eyebrow">THE WEDDING OF</p>
-        <h1>Andi Hardiwan<br /><span>&</span><br />Besse Kasmia Wardana</h1>
-        <div className="cover-flower">✿　❀　✿</div>
-        <p className="date">RABU, 13 JANUARI 2027</p>
-        <p className="to">Kepada Yth. Bapak/Ibu/Saudara/i</p>
-        <a className="primary cover-link" href="#undangan"><span className="cover-envelope"><Mail size={25} strokeWidth={1.4} /></span><span>Buka Undangan</span></a>
+        <div className="cover-left">
+          <div className="cover-left-ornament">❀</div>
+          <p className="eyebrow">THE WEDDING OF</p>
+          <h1>Andi Hardiwan<br /><span>&</span><br />Besse Kasmia Wardana</h1>
+          <div className="cover-flower">✿　❀　✿</div>
+          <p className="date">RABU, 13 JANUARI 2027</p>
+        </div>
+        <div className="invitation-card">
+          <div className="leaf-ornament">❧　❦　❧</div>
+          <div className="bird-flock" aria-hidden="true">{Array.from({length:7},(_,i)=><span key={i} className={`flying-bird bird-${i+1}`}>⌁</span>)}</div>
+          <p className="script-title">The Wedding Of</p>
+          <h2>BESSE ANA &amp; ANDI IWAN</h2>
+          <p className="card-date">13.01.2027</p>
+          <p className="to">Kepada Yth.<br />Tamu Undangan</p>
+          <a className="primary cover-link" href="#undangan"><span className="cover-envelope"><Mail size={19} strokeWidth={1.5} /></span><span>Buka Undangan</span></a>
+          <div className="peacock-ornament" aria-hidden="true">🦚　　🦚</div>
+        </div>
       </div>
 
       <main id="undangan">
@@ -63,12 +73,12 @@ function App() {
           <h2>Assalamu’alaikum<br />Warahmatullahi Wabarakatuh</h2>
           <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
           <div className="person">
-            <div className="portrait male"><span className="portrait-flower">❀</span><span className="portrait-symbol">♔</span></div>
+            <div className="portrait male"><img src="/andi-portrait.svg" alt="Ilustrasi Andi Hardiwan" /></div>
             <h2>Andi Hardiwan</h2><p>Putra</p>
           </div>
           <div className="amp">&</div>
           <div className="person">
-            <div className="portrait female"><span className="portrait-flower">❀</span><span className="portrait-symbol">♡</span></div>
+            <div className="portrait female"><img src="/besse-portrait.svg" alt="Ilustrasi Besse Kasmia Wardana" /></div>
             <h2>Besse Kasmia Wardana</h2><p>Putri</p>
           </div>
         </section>
