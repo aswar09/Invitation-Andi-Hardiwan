@@ -39,3 +39,5 @@
 @media(prefers-reduced-motion:reduce){.flying-bird{animation:none;opacity:.65;left:10%}.bird-2{left:22%}.bird-3{left:35%}.bird-4{left:48%}.bird-5{left:61%}.bird-6{left:74%}.bird-7{left:85%}}
 
 .cover:before,.cover:after{content:none}
+
+.flying-bird{width:22px;height:15px}.flying-bird svg{display:block;width:100%;height:100%;overflow:visible}
